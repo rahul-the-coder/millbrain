@@ -1,0 +1,5 @@
+venv_millbrain/
+__pycache__/
+*.pyc
+*.log
+screenshots/

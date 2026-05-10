@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/rahulbg98/openclaw-fly/**)",
+      "Bash(fly sftp *)"
+    ]
+  }
+}
